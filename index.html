@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lily Clothes</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#eaeded;
+}
+
+/* Top Navigation */
+
+.navbar{
+background:#131921;
+color:white;
+display:flex;
+align-items:center;
+padding:10px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+margin-right:20px;
+}
+
+.search{
+flex:1;
+}
+
+.search input{
+width:90%;
+padding:8px;
+border:none;
+border-radius:4px;
+}
+
+.cart{
+margin-left:20px;
+}
+
+/* Banner */
+
+.banner{
+background:#ff8fb1;
+color:white;
+text-align:center;
+padding:40px;
+font-size:28px;
+}
+
+/* Product Grid */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.product{
+background:white;
+padding:15px;
+border-radius:8px;
+box-shadow:0 0 5px #ccc;
+text-align:center;
+}
+
+.product img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.price{
+color:#b12704;
+font-size:18px;
+font-weight:bold;
+}
+
+button{
+background:#ffd814;
+border:none;
+padding:10px;
+margin-top:10px;
+width:100%;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#f7ca00;
+}
+
+footer{
+background:#131921;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">Lily Clothes</div>
+
+<div class="search">
+<input type="text" placeholder="Search Lily Clothes">
+</div>
+
+<div class="cart">
+🛒 Cart
+</div>
+</div>
+
+<div class="banner">
+Fashion Deals at Lily Clothes
+</div>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<h3>Women T-Shirt</h3>
+<p class="price">₹499</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c">
+<h3>Party Dress</h3>
+<p class="price">₹1299</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<h3>Denim Jeans</h3>
+<p class="price">₹999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1520975922284-9e0ce82759b9">
+<h3>Summer Top</h3>
+<p class="price">₹599</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521334884684-d80222895322">
+<h3>Casual Shirt</h3>
+<p class="price">₹799</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+<h3>Stylish Jacket</h3>
+<p class="price">₹1999</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 Lily Clothes | Online Fashion Store
+</footer>
+
+</body>
+</html>
